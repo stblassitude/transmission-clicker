@@ -5,3 +5,8 @@ DerivedData/
 .swiftpm/
 *.xcuserstate
 Config/Local.xcconfig
+
+# Release build output, and signing keys (see "Releasing" in README.md)
+/build/
+*.p8
+*.p12

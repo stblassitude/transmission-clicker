@@ -4,7 +4,7 @@ import TransmissionMock
 let usage = """
     Usage: swift run MockServer [options]
 
-    Simulated Transmission daemon for testing Transmission Remote.
+    Simulated Transmission daemon for testing Transmission Clicker.
 
     Options:
       --host <address>          Address to listen on (default 127.0.0.1; use 0.0.0.0 for devices)

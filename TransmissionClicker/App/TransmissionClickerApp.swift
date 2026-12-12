@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct TransmissionRemoteApp: App {
+struct TransmissionClickerApp: App {
     @State private var model = AppModel()
 
     var body: some Scene {

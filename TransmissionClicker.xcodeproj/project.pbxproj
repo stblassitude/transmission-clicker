@@ -11,16 +11,16 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		7E5A00000000000000000001 /* TransmissionRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TransmissionRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E5A00000000000000000001 /* TransmissionClicker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TransmissionClicker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7E5A00000000000000000002 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
 		7E5A00000000000000000003 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
 		7E5A00000000000000000004 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "App-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7E5A00000000000000000010 /* TransmissionRemote */ = {
+		7E5A00000000000000000010 /* TransmissionClicker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TransmissionRemote;
+			path = TransmissionClicker;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		7E5A00000000000000000020 = {
 			isa = PBXGroup;
 			children = (
-				7E5A00000000000000000010 /* TransmissionRemote */,
+				7E5A00000000000000000010 /* TransmissionClicker */,
 				7E5A00000000000000000021 /* Config */,
 				7E5A00000000000000000022 /* Products */,
 			);
@@ -59,7 +59,7 @@
 		7E5A00000000000000000022 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				7E5A00000000000000000001 /* TransmissionRemote.app */,
+				7E5A00000000000000000001 /* TransmissionClicker.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -67,9 +67,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		7E5A00000000000000000050 /* TransmissionRemote */ = {
+		7E5A00000000000000000050 /* TransmissionClicker */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionRemote" */;
+			buildConfigurationList = 7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionClicker" */;
 			buildPhases = (
 				7E5A00000000000000000030 /* Sources */,
 				7E5A00000000000000000031 /* Frameworks */,
@@ -80,14 +80,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7E5A00000000000000000010 /* TransmissionRemote */,
+				7E5A00000000000000000010 /* TransmissionClicker */,
 			);
-			name = TransmissionRemote;
+			name = TransmissionClicker;
 			packageProductDependencies = (
 				7E5A000000000000000000A0 /* TransmissionKit */,
 			);
-			productName = TransmissionRemote;
-			productReference = 7E5A00000000000000000001 /* TransmissionRemote.app */;
+			productName = TransmissionClicker;
+			productReference = 7E5A00000000000000000001 /* TransmissionClicker.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -105,7 +105,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionRemote" */;
+			buildConfigurationList = 7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionClicker" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -123,7 +123,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				7E5A00000000000000000050 /* TransmissionRemote */,
+				7E5A00000000000000000050 /* TransmissionClicker */,
 			);
 		};
 /* End PBXProject section */
@@ -182,7 +182,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionRemote" */ = {
+		7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionClicker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7E5A00000000000000000070 /* Debug */,
@@ -191,7 +191,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionRemote" */ = {
+		7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionClicker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7E5A00000000000000000072 /* Debug */,

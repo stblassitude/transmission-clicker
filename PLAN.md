@@ -1,4 +1,4 @@
-# Transmission Remote for iPadOS and iOS: implementation plan
+# Transmission Clicker for iPadOS and iOS: implementation plan
 
 ## Decisions (2026-12-12)
 
@@ -9,7 +9,8 @@
 - **Mock server:** Swift executable with no dependencies.
 - **Project:** Xcode synchronized folders, a local Swift package, build settings in `.xcconfig`.
 - **Languages:** English and German.
-- **Bundle ID:** `de.lassitu.TransmissionRemote`.
+- **Name:** Transmission Clicker, as the combinations of "Transmission Remote" were taken on the App Store.
+- **Bundle ID:** `de.lassitu.TransmissionRemote`, from the earlier name; it stays, as App Store Connect knows the app by it.
 - **iCloud sync:** none.
 - **Not supported:** menu bar/tray icon, clipboard watcher, local path mappings, update checker,
   GeoIP. Proxy support and client certificates come in Phase 3.
@@ -57,7 +58,7 @@ layout that suits it, rather than a copy of the desktop UI.
 ## 2. Architecture
 
 ```
-TransmissionRemote/            Xcode project (iOS app target, iPhone + iPad; runs on Apple Silicon Macs)
+TransmissionClicker/            Xcode project (iOS app target, iPhone + iPad; runs on Apple Silicon Macs)
 ├─ App/                        SwiftUI app, scenes, commands (menus/keyboard shortcuts)
 ├─ Features/                   TorrentList, Sidebar, Detail(General/Trackers/Peers/Files/Pieces),
 │                              AddTorrent, Properties, SessionSettings, Connections, Stats

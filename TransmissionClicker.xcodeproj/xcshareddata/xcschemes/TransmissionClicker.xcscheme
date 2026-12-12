@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "7E5A00000000000000000050"
-               BuildableName = "TransmissionRemote.app"
-               BlueprintName = "TransmissionRemote"
-               ReferencedContainer = "container:TransmissionRemote.xcodeproj">
+               BuildableName = "TransmissionClicker.app"
+               BlueprintName = "TransmissionClicker"
+               ReferencedContainer = "container:TransmissionClicker.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "7E5A00000000000000000050"
-            BuildableName = "TransmissionRemote.app"
-            BlueprintName = "TransmissionRemote"
-            ReferencedContainer = "container:TransmissionRemote.xcodeproj">
+            BuildableName = "TransmissionClicker.app"
+            BlueprintName = "TransmissionClicker"
+            ReferencedContainer = "container:TransmissionClicker.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "7E5A00000000000000000050"
-            BuildableName = "TransmissionRemote.app"
-            BlueprintName = "TransmissionRemote"
-            ReferencedContainer = "container:TransmissionRemote.xcodeproj">
+            BuildableName = "TransmissionClicker.app"
+            BlueprintName = "TransmissionClicker"
+            ReferencedContainer = "container:TransmissionClicker.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

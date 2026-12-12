@@ -1,6 +1,7 @@
-// Build settings of the TransmissionRemote app target.
+// Build settings of the TransmissionClicker app target.
 
 PRODUCT_NAME = $(TARGET_NAME)
+// From the app's first name, Transmission Remote; it must stay, as App Store Connect knows the app by it.
 PRODUCT_BUNDLE_IDENTIFIER = de.lassitu.TransmissionRemote
 MARKETING_VERSION = 0.1.0
 CURRENT_PROJECT_VERSION = 1
@@ -13,9 +14,11 @@ SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO
 // Info.plist: generated, merged with the keys that cannot be expressed as build settings.
 GENERATE_INFOPLIST_FILE = YES
 INFOPLIST_FILE = Config/App-Info.plist
-INFOPLIST_KEY_CFBundleDisplayName = Transmission Remote
+INFOPLIST_KEY_CFBundleDisplayName = Transmission Clicker
 INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities
-INFOPLIST_KEY_NSLocalNetworkUsageDescription = Transmission Remote connects to Transmission daemons on your local network.
+// Only the system's HTTPS: exempt, so TestFlight doesn't ask about export compliance for each build.
+INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO
+INFOPLIST_KEY_NSLocalNetworkUsageDescription = Transmission Clicker connects to Transmission daemons on your local network.
 INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES
 INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES
 INFOPLIST_KEY_UILaunchScreen_Generation = YES

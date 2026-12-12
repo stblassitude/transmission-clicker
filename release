@@ -1,0 +1,53 @@
+#!/bin/bash
+# Sets MARKETING_VERSION in Config/App.xcconfig, commits, tags v<version> and pushes.
+# The tag starts .github/workflows/apple-testflight.yml. See "Releasing" in README.md.
+#
+#   ./release 1.2.0        asks before pushing
+#   ./release -y 1.2.0     doesn't ask
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+yes=
+if [ "${1:-}" = -y ]; then
+    yes=1
+    shift
+fi
+if [ $# -ne 1 ] || ! [[ $1 =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+    echo "usage: $0 [-y] <major.minor.patch>" >&2
+    exit 2
+fi
+version=$1
+tag=v$version
+xcconfig=Config/App.xcconfig
+
+fail() {
+    echo "$0: $*" >&2
+    exit 1
+}
+
+# Only from an up-to-date main without local changes, so the tag is what's on GitHub.
+[ "$(git branch --show-current)" = main ] || fail "not on main"
+[ -z "$(git status --porcelain)" ] || fail "uncommitted changes"
+git fetch --quiet origin main --tags
+[ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || fail "main differs from origin/main"
+! git rev-parse --quiet --verify "refs/tags/$tag" >/dev/null || fail "$tag exists already"
+
+sed -i '' "s/^MARKETING_VERSION = .*/MARKETING_VERSION = $version/" "$xcconfig"
+grep -q "^MARKETING_VERSION = $version$" "$xcconfig" || fail "could not set MARKETING_VERSION in $xcconfig"
+
+if ! git diff --quiet; then
+    git commit --quiet -m "Release $version" -- "$xcconfig"
+fi
+git tag -a "$tag" -m "Release $version"
+git log --oneline --decorate -1
+
+if [ -z "$yes" ]; then
+    read -r -p "Push main and $tag to origin? [y/N] " answer
+    if [ "$answer" != y ]; then
+        echo "Not pushed. To undo: git tag -d $tag && git reset --hard origin/main"
+        exit 0
+    fi
+fi
+git push --quiet origin main "$tag"
+echo "Pushed $tag; follow the upload under Actions on GitHub."

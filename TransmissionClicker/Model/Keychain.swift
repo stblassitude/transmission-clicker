@@ -3,6 +3,7 @@ import Security
 
 /// Stores connection passwords as generic Keychain items, keyed by profile id.
 enum Keychain {
+    /// Named after the bundle ID; changing it would lose the stored passwords.
     private static let service = "de.lassitu.TransmissionRemote.connection"
 
     static func password(for id: UUID) -> String? {
