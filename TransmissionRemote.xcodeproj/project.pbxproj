@@ -1,0 +1,220 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7E5A00000000000000000040 /* TransmissionKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E5A000000000000000000A0 /* TransmissionKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7E5A00000000000000000001 /* TransmissionRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TransmissionRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7E5A00000000000000000002 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+		7E5A00000000000000000003 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		7E5A00000000000000000004 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "App-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7E5A00000000000000000010 /* TransmissionRemote */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TransmissionRemote;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7E5A00000000000000000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E5A00000000000000000040 /* TransmissionKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7E5A00000000000000000020 = {
+			isa = PBXGroup;
+			children = (
+				7E5A00000000000000000010 /* TransmissionRemote */,
+				7E5A00000000000000000021 /* Config */,
+				7E5A00000000000000000022 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7E5A00000000000000000021 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				7E5A00000000000000000002 /* Project.xcconfig */,
+				7E5A00000000000000000003 /* App.xcconfig */,
+				7E5A00000000000000000004 /* App-Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		7E5A00000000000000000022 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7E5A00000000000000000001 /* TransmissionRemote.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E5A00000000000000000050 /* TransmissionRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionRemote" */;
+			buildPhases = (
+				7E5A00000000000000000030 /* Sources */,
+				7E5A00000000000000000031 /* Frameworks */,
+				7E5A00000000000000000032 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7E5A00000000000000000010 /* TransmissionRemote */,
+			);
+			name = TransmissionRemote;
+			packageProductDependencies = (
+				7E5A000000000000000000A0 /* TransmissionKit */,
+			);
+			productName = TransmissionRemote;
+			productReference = 7E5A00000000000000000001 /* TransmissionRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E5A00000000000000000060 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					7E5A00000000000000000050 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionRemote" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				de,
+				Base,
+			);
+			mainGroup = 7E5A00000000000000000020;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7E5A00000000000000000090 /* XCLocalSwiftPackageReference "Packages/TransmissionKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7E5A00000000000000000022 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E5A00000000000000000050 /* TransmissionRemote */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7E5A00000000000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7E5A00000000000000000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7E5A00000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E5A00000000000000000002 /* Project.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7E5A00000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E5A00000000000000000002 /* Project.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		7E5A00000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E5A00000000000000000003 /* App.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = PJ7B4RMRCG;
+			};
+			name = Debug;
+		};
+		7E5A00000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E5A00000000000000000003 /* App.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = PJ7B4RMRCG;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7E5A00000000000000000080 /* Build configuration list for PBXProject "TransmissionRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5A00000000000000000070 /* Debug */,
+				7E5A00000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7E5A00000000000000000081 /* Build configuration list for PBXNativeTarget "TransmissionRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E5A00000000000000000072 /* Debug */,
+				7E5A00000000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7E5A00000000000000000090 /* XCLocalSwiftPackageReference "Packages/TransmissionKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TransmissionKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7E5A000000000000000000A0 /* TransmissionKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TransmissionKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7E5A00000000000000000060 /* Project object */;
+}

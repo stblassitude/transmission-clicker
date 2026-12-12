@@ -1,0 +1,2 @@
+// Copy to Config/Local.xcconfig (git-ignored) to set machine-specific values.
+DEVELOPMENT_TEAM = ABCDE12345
